@@ -1,0 +1,8 @@
+version,noise_sd,contrast_to_noise
+A_prepared,0.0458,12.5321
+B_bilateral,0.0325,17.3593
+C_window,0.0558,12.5955
+D_bilateral_window,0.0409,17.4585
+E_hist_eq,0.0617,11.9125
+F_bilateral_clahe,0.0476,14.8704
+G_bilateral_window_blackhat,0.0540,13.9079

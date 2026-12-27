@@ -1,0 +1,15 @@
+section,what,value,ci_low,ci_high,p,p_holm
+AUROC,A_prepared,0.5506,0.4072,0.6884,,
+AUROC,B_bilateral,0.5873,0.4476,0.7261,,
+AUROC,C_window,0.5542,0.4071,0.6940,,
+AUROC,D_bilateral_window,0.5441,0.4044,0.6838,,
+AUROC,E_hist_eq,0.5303,0.3906,0.6682,,
+AUROC,F_bilateral_clahe,0.6287,0.4825,0.7693,,
+AUROC,G_bilateral_window_blackhat,0.6158,0.4733,0.7537,,
+"change, main test",D_bilateral_window - A_prepared,-0.0064,-0.0809,0.0662,0.8606,0.8606
+"change, parts of the main test",B_bilateral - A_prepared,0.0368,-0.0358,0.1122,0.2877,0.8630
+"change, parts of the main test",C_window - A_prepared,0.0037,-0.0671,0.0726,0.9197,0.9197
+"change, parts of the main test",interaction D - B - C + A,-0.0469,-0.1397,0.0414,0.2900,0.8630
+"change, alternatives",E_hist_eq - A_prepared,-0.0202,-0.0974,0.0551,0.5760,0.5760
+"change, alternatives",F_bilateral_clahe - A_prepared,0.0781,-0.0147,0.1765,0.0600,0.1800
+"change, alternatives",G_bilateral_window_blackhat - A_prepared,0.0653,-0.0055,0.1443,0.0643,0.1800

@@ -1,0 +1,11 @@
+section,what,value,ci_low,ci_high,p,p_holm
+"AUROC, 66 people",dark_fraction,0.7877,0.6710,0.8915,0.0001,0.0002
+"AUROC, 66 people",ventricular_ratio,0.7849,0.6636,0.8879,0.0001,0.0002
+"AUROC, 100 test people",dark_fraction,0.6651,0.5546,0.7687,0.0036,0.0072
+"AUROC, 100 test people",ventricular_ratio,0.6435,0.5334,0.7507,0.0130,0.0130
+"cut-off 0.2218, 100 test people",sensitivity dark_fraction,0.5714,0.4327,0.6998,,
+"cut-off 0.2218, 100 test people",specificity dark_fraction,0.6471,0.5099,0.7637,,
+"cut-off 0.2218, 100 test people",balanced accuracy dark_fraction,0.6092,0.5100,0.7007,,
+"cut-off 0.0805, 100 test people",sensitivity ventricular_ratio,0.6122,0.4725,0.7357,,
+"cut-off 0.0805, 100 test people",specificity ventricular_ratio,0.6471,0.5099,0.7637,,
+"cut-off 0.0805, 100 test people",balanced accuracy ventricular_ratio,0.6297,0.5312,0.7207,,

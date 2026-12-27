@@ -1,0 +1,1989 @@
+case,model,condition,truth,pred,answer,mask_ok
+CHNCXR_0001_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0001_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0001_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0002_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0002_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0002_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0003_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0003_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0003_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0004_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0004_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0004_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0005_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0005_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0005_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0006_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0006_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0006_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0007_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0007_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0007_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0008_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0008_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0008_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0009_0,medgemma1.5:4b,original,False,,"Based on the image, the findings are suggestive of interstitial lung disease. Therefore, the answer is: TB or Normal",True
+CHNCXR_0009_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0009_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0010_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0010_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0010_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0011_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0011_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0011_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0012_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0012_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0012_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0013_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0013_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0013_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0014_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0014_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0014_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0015_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0015_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0015_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0016_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0016_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0016_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0017_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0017_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0017_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0018_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0018_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0018_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0019_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0019_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0019_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0020_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0020_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0020_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0021_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0021_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0021_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0022_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0022_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0022_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0023_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0023_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0023_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0024_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0024_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0024_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0025_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0025_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0025_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0026_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0026_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0026_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0027_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0027_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0027_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0028_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0028_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0028_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0029_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0029_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0029_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0030_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0030_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0030_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0031_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0031_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0031_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0032_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0032_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0032_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0033_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0033_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0033_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0034_0,medgemma1.5:4b,original,False,,"Based on the provided image, it is difficult to definitively diagnose tuberculosis. However, there are some findings that could be suggestive, such as increased opacity in the right lower lung field. Further evaluation is needed to rule out other possible causes.
+
+Therefore, the answer is: TB or Normal",True
+CHNCXR_0034_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0034_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0035_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0035_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0035_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0036_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0036_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0036_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0037_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0037_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0037_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0038_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0038_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0038_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0039_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0039_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0039_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0040_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0040_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0040_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0041_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0041_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0041_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0042_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0042_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0042_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0043_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0043_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0043_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0044_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0044_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0044_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0045_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0045_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0045_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0046_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0046_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0046_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0047_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0047_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0047_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0048_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0048_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0048_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0049_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0049_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0049_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0050_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0050_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0050_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0051_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0051_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0051_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0052_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0052_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0052_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0053_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0053_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0053_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0054_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0054_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0054_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0055_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0055_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0055_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0056_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0056_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0056_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0057_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0057_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0057_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0058_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0058_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0058_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0059_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0059_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0059_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0060_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0060_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0060_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0061_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0061_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0061_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0062_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0062_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0062_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0063_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0063_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0063_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0064_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0064_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0064_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0065_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0065_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0065_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0066_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0066_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0066_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0067_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0067_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0067_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0068_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0068_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0068_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0069_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0069_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0069_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0070_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0070_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0070_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0071_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0071_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0071_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0072_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0072_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0072_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0073_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0073_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0073_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0074_0,medgemma1.5:4b,original,False,False,Normal,False
+CHNCXR_0074_0,medgemma1.5:4b,lung_window,False,False,Normal,False
+CHNCXR_0074_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,False
+CHNCXR_0075_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0075_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0075_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0076_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0076_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0076_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0077_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0077_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0077_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0078_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0078_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0078_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0079_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0079_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0079_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0080_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0080_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0080_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0081_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0081_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0081_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0082_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0082_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0082_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0083_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0083_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0083_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0084_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0084_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0084_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0085_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0085_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0085_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0086_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0086_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0086_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0087_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0087_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0087_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0088_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0088_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0088_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0089_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0089_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0089_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0090_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0090_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0090_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0091_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0091_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0091_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0092_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0092_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0092_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0093_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0093_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0093_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0094_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0094_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0094_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0095_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0095_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0095_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0096_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0096_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0096_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0097_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0097_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0097_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0098_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0098_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0098_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0099_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0099_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0099_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0100_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0100_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0100_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0101_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0101_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0101_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0102_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0102_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0102_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0103_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0103_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0103_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0104_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0104_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0104_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0105_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0105_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0105_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0106_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0106_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0106_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0107_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0107_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0107_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0108_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0108_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0108_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0109_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0109_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0109_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0110_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0110_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0110_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0111_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0111_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0111_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0112_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0112_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0112_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0113_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0113_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0113_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0114_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0114_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0114_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0115_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0115_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0115_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0116_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0116_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0116_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0117_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0117_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0117_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0118_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0118_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0118_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0119_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0119_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0119_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0120_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0120_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0120_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0121_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0121_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0121_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0122_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0122_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0122_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0123_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0123_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0123_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0124_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0124_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0124_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0125_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0125_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0125_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0126_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0126_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0126_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0127_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0127_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0127_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0128_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0128_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0128_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0129_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0129_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0129_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0130_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0130_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0130_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0131_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0131_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0131_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0132_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0132_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0132_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0133_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0133_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0133_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0134_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0134_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0134_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0135_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0135_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0135_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0136_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0136_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0136_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0137_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0137_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0137_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0138_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0138_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0138_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0139_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0139_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0139_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0140_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0140_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0140_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0141_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0141_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0141_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0142_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0142_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0142_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0143_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0143_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0143_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0144_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0144_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0144_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0145_0,medgemma1.5:4b,original,False,True,TB,True
+CHNCXR_0145_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0145_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0146_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0146_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0146_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0147_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0147_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0147_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0148_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0148_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0148_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0149_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0149_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0149_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0150_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0150_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0150_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0151_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0151_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0151_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0152_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0152_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0152_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0153_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0153_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0153_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0154_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0154_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0154_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0155_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0155_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0155_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0156_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0156_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0156_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0157_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0157_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0157_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0158_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0158_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0158_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0159_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0159_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0159_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0160_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0160_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0160_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0161_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0161_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0161_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0162_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0162_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0162_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0163_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0163_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0163_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0164_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0164_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0164_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0165_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0165_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0165_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0166_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0166_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0166_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0167_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0167_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0167_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0168_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0168_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0168_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0169_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0169_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0169_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0170_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0170_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0170_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0171_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0171_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0171_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0172_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0172_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0172_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0173_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0173_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0173_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0174_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0174_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0174_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0175_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0175_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0175_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0176_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0176_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0176_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0177_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0177_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0177_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0178_0,medgemma1.5:4b,original,False,True,TB,False
+CHNCXR_0178_0,medgemma1.5:4b,lung_window,False,True,TB,False
+CHNCXR_0178_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,False
+CHNCXR_0179_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0179_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0179_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0180_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0180_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0180_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0181_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0181_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0181_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0182_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0182_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0182_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0183_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0183_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0183_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0184_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0184_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0184_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0185_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0185_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0185_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0186_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0186_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0186_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0187_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0187_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0187_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0188_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0188_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0188_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0189_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0189_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0189_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0190_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0190_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0190_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0191_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0191_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0191_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0192_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0192_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0192_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0193_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0193_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0193_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0194_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0194_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0194_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0195_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0195_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0195_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0196_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0196_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0196_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0197_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0197_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0197_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0198_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0198_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0198_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0199_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0199_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0199_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0200_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0200_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0200_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0201_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0201_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0201_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0202_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0202_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0202_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0203_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0203_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0203_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0204_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0204_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0204_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0205_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0205_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0205_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0206_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0206_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0206_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0207_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0207_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0207_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0208_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0208_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0208_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0209_0,medgemma1.5:4b,original,False,True,TB,True
+CHNCXR_0209_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0209_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0210_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0210_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0210_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0211_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0211_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0211_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0212_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0212_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0212_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0213_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0213_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0213_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0214_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0214_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0214_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0215_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0215_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0215_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0216_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0216_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0216_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0217_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0217_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0217_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0218_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0218_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0218_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0219_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0219_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0219_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0220_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0220_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0220_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0221_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0221_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0221_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0222_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0222_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0222_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0223_0,medgemma1.5:4b,original,False,True,TB,True
+CHNCXR_0223_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0223_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0224_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0224_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0224_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0225_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0225_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0225_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0226_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0226_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0226_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0227_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0227_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0227_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0228_0,medgemma1.5:4b,original,False,,TB or Normal,False
+CHNCXR_0228_0,medgemma1.5:4b,lung_window,False,,TB or Normal,False
+CHNCXR_0228_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,False
+CHNCXR_0229_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0229_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0229_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0230_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0230_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0230_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0231_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0231_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0231_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0232_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0232_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0232_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0233_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0233_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0233_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0234_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0234_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0234_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0235_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0235_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0235_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0236_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0236_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0236_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0237_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0237_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0237_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0238_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0238_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0238_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0239_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0239_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0239_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0240_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0240_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0240_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0241_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0241_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0241_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0242_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0242_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0242_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0243_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0243_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0243_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0244_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0244_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0244_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0245_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0245_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0245_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0246_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0246_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0246_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0247_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0247_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0247_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0248_0,medgemma1.5:4b,original,False,,TB or Normal,True
+CHNCXR_0248_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0248_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0249_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0249_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0249_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0250_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0250_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0250_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0251_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0251_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0251_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0252_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0252_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0252_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0253_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0253_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0253_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0254_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0254_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0254_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0255_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0255_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0255_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0256_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0256_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0256_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0257_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0257_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0257_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0258_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0258_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0258_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0259_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0259_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0259_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0260_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0260_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0260_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0261_0,medgemma1.5:4b,original,False,True,TB,True
+CHNCXR_0261_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0261_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0262_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0262_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0262_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0263_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0263_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0263_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0264_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0264_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0264_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,,TB or Normal,True
+CHNCXR_0265_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0265_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0265_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0266_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0266_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0266_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0267_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0267_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0267_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0268_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0268_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0268_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0269_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0269_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0269_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0270_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0270_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0270_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0271_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0271_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0271_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0272_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0272_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0272_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0273_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0273_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0273_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0274_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0274_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0274_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0275_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0275_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0275_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0276_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0276_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0276_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0277_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0277_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0277_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0278_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0278_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0278_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0279_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0279_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0279_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0280_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0280_0,medgemma1.5:4b,lung_window,False,True,TB,True
+CHNCXR_0280_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0281_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0281_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0281_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0282_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0282_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0282_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0283_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0283_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0283_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0284_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0284_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0284_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0285_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0285_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0285_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0286_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0286_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0286_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0287_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0287_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0287_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0288_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0288_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0288_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0289_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0289_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0289_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0290_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0290_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0290_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0291_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0291_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0291_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0292_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0292_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0292_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0293_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0293_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0293_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0294_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0294_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0294_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0295_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0295_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0295_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0296_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0296_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0296_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0297_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0297_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0297_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0298_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0298_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0298_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0299_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0299_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0299_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0300_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0300_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0300_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0301_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0301_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0301_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0302_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0302_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0302_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0303_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0303_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0303_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0304_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0304_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0304_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0305_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0305_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0305_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0306_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0306_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0306_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0307_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0307_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0307_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0308_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0308_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0308_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0309_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0309_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0309_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0310_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0310_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0310_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0311_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0311_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0311_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0312_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0312_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0312_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0313_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0313_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0313_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0314_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0314_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0314_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0315_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0315_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0315_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0316_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0316_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0316_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0317_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0317_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0317_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0318_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0318_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0318_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0319_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0319_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0319_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,True,TB,True
+CHNCXR_0320_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0320_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0320_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0321_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0321_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0321_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0322_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0322_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0322_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0323_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0323_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0323_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0324_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0324_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0324_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0325_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0325_0,medgemma1.5:4b,lung_window,False,,TB or Normal,True
+CHNCXR_0325_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0326_0,medgemma1.5:4b,original,False,False,Normal,True
+CHNCXR_0326_0,medgemma1.5:4b,lung_window,False,False,Normal,True
+CHNCXR_0326_0,medgemma1.5:4b,smooth_clahe_mild_lungs,False,False,Normal,True
+CHNCXR_0327_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0327_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0327_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0328_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0328_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0328_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0329_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0329_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0329_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0330_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0330_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0330_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0331_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0331_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0331_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0332_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0332_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0332_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0333_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0333_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0333_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0334_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0334_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0334_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0335_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0335_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0335_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0336_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0336_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0336_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0337_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0337_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0337_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0338_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0338_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0338_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0339_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0339_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0339_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0340_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0340_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0340_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0341_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0341_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0341_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0342_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0342_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0342_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0343_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0343_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0343_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0344_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0344_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0344_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0345_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0345_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0345_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0346_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0346_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0346_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0347_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0347_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0347_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0348_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0348_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0348_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0349_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0349_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0349_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0350_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0350_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0350_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0351_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0351_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0351_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0352_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0352_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0352_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0353_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0353_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0353_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0354_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0354_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0354_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0355_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0355_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0355_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0356_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0356_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0356_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0357_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0357_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0357_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0358_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0358_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0358_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0359_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0359_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0359_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0360_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0360_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0360_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0361_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0361_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0361_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0362_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0362_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0362_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0363_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0363_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0363_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0364_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0364_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0364_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0365_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0365_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0365_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0366_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0366_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0366_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0367_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0367_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0367_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0368_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0368_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0368_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0369_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0369_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0369_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0370_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0370_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0370_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0371_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0371_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0371_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0372_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0372_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0372_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0373_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0373_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0373_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0374_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0374_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0374_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0375_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0375_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0375_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0376_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0376_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0376_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0377_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0377_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0377_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0378_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0378_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0378_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0379_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0379_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0379_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0380_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0380_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0380_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0381_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0381_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0381_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0382_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0382_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0382_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0383_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0383_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0383_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0384_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0384_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0384_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0385_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0385_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0385_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0386_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0386_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0386_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0387_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0387_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0387_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0388_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0388_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0388_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0389_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0389_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0389_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0390_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0390_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0390_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0391_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0391_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0391_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0392_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0392_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0392_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0393_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0393_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0393_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0394_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0394_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0394_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0395_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0395_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0395_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0396_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0396_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0396_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0397_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0397_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0397_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0398_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0398_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0398_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0399_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0399_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0399_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0400_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0400_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0400_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0401_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0401_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0401_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0402_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0402_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0402_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0403_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0403_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0403_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0404_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0404_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0404_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0405_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0405_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0405_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0406_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0406_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0406_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0407_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0407_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0407_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0408_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0408_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0408_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0409_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0409_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0409_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0410_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0410_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0410_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0411_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0411_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0411_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0412_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0412_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0412_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0413_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0413_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0413_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0414_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0414_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0414_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0415_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0415_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0415_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0416_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0416_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0416_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0417_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0417_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0417_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0418_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0418_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0418_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0419_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0419_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0419_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0420_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0420_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0420_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0421_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0421_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0421_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0422_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0422_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0422_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0423_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0423_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0423_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0424_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0424_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0424_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0425_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0425_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0425_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0426_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0426_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0426_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0427_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0427_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0427_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0428_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0428_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0428_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0429_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0429_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0429_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0430_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0430_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0430_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0431_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0431_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0431_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0432_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0432_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0432_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0433_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0433_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0433_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0434_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0434_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0434_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0435_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0435_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0435_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0436_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0436_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0436_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0437_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0437_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0437_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0438_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0438_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0438_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0439_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0439_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0439_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0440_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0440_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0440_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0441_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0441_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0441_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0442_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0442_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0442_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0443_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0443_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0443_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0444_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0444_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0444_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0445_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0445_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0445_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0446_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0446_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0446_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0447_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0447_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0447_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0448_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0448_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0448_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0449_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0449_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0449_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0450_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0450_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0450_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0451_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0451_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0451_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0452_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0452_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0452_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0453_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0453_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0453_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0454_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0454_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0454_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0455_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0455_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0455_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0456_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0456_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0456_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0457_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0457_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0457_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0458_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0458_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0458_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0459_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0459_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0459_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0460_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0460_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0460_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0461_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0461_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0461_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0462_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0462_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0462_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0463_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0463_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0463_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0464_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0464_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0464_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0465_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0465_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0465_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0466_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0466_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0466_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0467_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0467_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0467_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0468_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0468_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0468_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0469_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0469_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0469_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0470_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0470_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0470_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0471_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0471_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0471_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0472_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0472_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0472_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0473_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0473_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0473_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0474_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0474_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0474_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0475_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0475_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0475_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0476_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0476_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0476_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0477_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0477_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0477_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0478_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0478_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0478_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0479_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0479_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0479_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0480_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0480_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0480_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0481_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0481_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0481_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0482_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0482_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0482_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0483_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0483_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0483_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0484_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0484_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0484_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0485_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0485_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0485_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0486_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0486_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0486_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0487_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0487_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0487_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0488_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0488_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0488_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0489_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0489_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0489_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0490_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0490_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0490_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0491_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0491_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0491_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0492_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0492_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0492_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0493_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0493_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0493_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0494_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0494_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0494_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0495_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0495_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0495_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0496_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0496_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0496_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0497_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0497_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0497_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0498_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0498_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0498_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0499_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0499_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0499_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0500_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0500_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0500_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0501_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0501_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0501_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0502_1,medgemma1.5:4b,original,True,True,TB,False
+CHNCXR_0502_1,medgemma1.5:4b,lung_window,True,True,TB,False
+CHNCXR_0502_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,False
+CHNCXR_0503_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0503_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0503_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0504_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0504_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0504_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0505_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0505_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0505_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0506_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0506_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0506_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0507_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0507_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0507_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0508_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0508_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0508_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0509_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0509_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0509_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0510_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0510_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0510_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0511_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0511_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0511_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0512_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0512_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0512_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0513_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0513_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0513_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0514_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0514_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0514_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0515_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0515_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0515_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0516_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0516_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0516_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0517_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0517_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0517_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0518_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0518_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0518_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0519_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0519_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0519_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0520_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0520_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0520_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0521_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0521_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0521_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0522_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0522_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0522_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0523_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0523_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0523_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0524_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0524_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0524_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0525_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0525_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0525_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0526_1,medgemma1.5:4b,original,True,True,TB,False
+CHNCXR_0526_1,medgemma1.5:4b,lung_window,True,True,TB,False
+CHNCXR_0526_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,False
+CHNCXR_0527_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0527_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0527_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0528_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0528_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0528_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0529_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0529_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0529_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0530_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0530_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0530_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0531_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0531_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0531_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0532_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0532_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0532_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0533_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0533_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0533_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0534_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0534_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0534_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0535_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0535_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0535_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0536_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0536_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0536_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0537_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0537_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0537_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0538_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0538_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0538_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0539_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0539_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0539_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0540_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0540_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0540_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0541_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0541_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0541_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0542_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0542_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0542_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0543_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0543_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0543_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0544_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0544_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0544_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0545_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0545_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0545_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0546_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0546_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0546_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0547_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0547_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0547_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0548_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0548_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0548_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0549_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0549_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0549_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0550_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0550_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0550_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0551_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0551_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0551_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0552_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0552_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0552_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0553_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0553_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0553_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0554_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0554_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0554_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0555_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0555_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0555_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0556_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0556_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0556_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0557_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0557_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0557_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0558_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0558_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0558_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0559_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0559_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0559_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0560_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0560_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0560_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0561_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0561_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0561_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0562_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0562_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0562_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0563_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0563_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0563_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0564_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0564_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0564_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0565_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0565_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0565_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0566_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0566_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0566_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0567_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0567_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0567_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0568_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0568_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0568_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0569_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0569_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0569_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0570_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0570_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0570_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0571_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0571_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0571_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0572_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0572_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0572_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0573_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0573_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0573_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0574_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0574_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0574_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0575_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0575_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0575_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0576_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0576_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0576_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0577_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0577_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0577_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0578_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0578_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0578_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0579_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0579_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0579_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0580_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0580_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0580_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0581_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0581_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0581_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0582_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0582_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0582_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0583_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0583_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0583_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0584_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0584_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0584_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0585_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0585_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0585_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0586_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0586_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0586_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0587_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0587_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0587_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0588_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0588_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0588_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0589_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0589_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0589_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0590_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0590_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0590_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0591_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0591_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0591_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0592_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0592_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0592_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0593_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0593_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0593_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0594_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0594_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0594_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0595_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0595_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0595_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0596_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0596_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0596_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0597_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0597_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0597_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0598_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0598_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0598_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0599_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0599_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0599_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0600_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0600_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0600_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0601_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0601_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0601_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0602_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0602_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0602_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0603_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0603_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0603_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0604_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0604_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0604_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0605_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0605_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0605_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0606_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0606_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0606_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0607_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0607_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0607_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0608_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0608_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0608_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0609_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0609_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0609_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0610_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0610_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0610_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0611_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0611_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0611_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0612_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0612_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0612_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0613_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0613_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0613_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0614_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0614_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0614_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0615_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0615_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0615_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0616_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0616_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0616_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0617_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0617_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0617_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0618_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0618_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0618_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0619_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0619_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0619_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0620_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0620_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0620_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0621_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0621_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0621_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0622_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0622_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0622_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0623_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0623_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0623_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0624_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0624_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0624_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0625_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0625_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0625_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0626_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0626_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0626_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0627_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0627_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0627_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0628_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0628_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0628_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0629_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0629_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0629_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0630_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0630_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0630_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0631_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0631_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0631_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0632_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0632_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0632_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0633_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0633_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0633_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0634_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0634_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0634_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0635_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0635_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0635_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0636_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0636_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0636_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0637_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0637_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0637_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0638_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0638_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0638_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0639_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0639_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0639_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0640_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0640_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0640_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0641_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0641_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0641_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0642_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0642_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0642_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0643_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0643_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0643_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0644_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0644_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0644_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0645_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0645_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0645_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0646_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0646_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0646_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0647_1,medgemma1.5:4b,original,True,,TB or Normal,True
+CHNCXR_0647_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0647_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,,TB or Normal,True
+CHNCXR_0648_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0648_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0648_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0649_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0649_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0649_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0650_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0650_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0650_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0651_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0651_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0651_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0652_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0652_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0652_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0653_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0653_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0653_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0654_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0654_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0654_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0655_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0655_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0655_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0656_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0656_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0656_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0657_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0657_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0657_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0658_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0658_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0658_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0659_1,medgemma1.5:4b,original,True,False,Normal,True
+CHNCXR_0659_1,medgemma1.5:4b,lung_window,True,False,Normal,True
+CHNCXR_0659_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,False,Normal,True
+CHNCXR_0660_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0660_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0660_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0661_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0661_1,medgemma1.5:4b,lung_window,True,True,TB,True
+CHNCXR_0661_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True
+CHNCXR_0662_1,medgemma1.5:4b,original,True,True,TB,True
+CHNCXR_0662_1,medgemma1.5:4b,lung_window,True,,TB or Normal,True
+CHNCXR_0662_1,medgemma1.5:4b,smooth_clahe_mild_lungs,True,True,TB,True

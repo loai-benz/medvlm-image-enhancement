@@ -1,0 +1,28 @@
+[project]
+name = "medvlm-enhance"
+version = "0.1.0"
+description = "Classical image enhancement for a frozen medical VLM (MedGemma): dementia on brain MRI and TB on chest X-rays"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10.1",
+    "matplotlib>=3.8",
+    "gradio>=4.40",
+]
+
+[dependency-groups]
+# installed by default with `uv sync`; SciPy and scikit-image are used only as reference implementations in tests
+dev = [
+    "pytest>=8",
+    "scipy>=1.11",
+    "scikit-image>=0.22",
+]
+
+[tool.uv]
+package = false  # code runs from the repository root (python -m scripts.x); nothing to build or install
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+markers = ["slow: needs downloaded data (run with: pytest -m slow)"]
+addopts = "-m 'not slow'"

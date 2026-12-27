@@ -1,0 +1,86 @@
+{
+ "medgemma": {
+  "auroc": {
+   "A_prepared": 0.5505514705882353,
+   "B_bilateral": 0.5873161764705882,
+   "C_window": 0.5542279411764706,
+   "D_bilateral_window": 0.5441176470588235,
+   "E_hist_eq": 0.5303308823529411,
+   "F_bilateral_clahe": 0.6286764705882353,
+   "G_bilateral_window_blackhat": 0.6158088235294118
+  },
+  "pick": "F_bilateral_clahe",
+  "cutoff": {
+   "A_prepared": -3.3717761517765092,
+   "B_bilateral": -3.1625696458357826,
+   "C_window": -3.23380147982071,
+   "D_bilateral_window": -3.005465517919252,
+   "E_hist_eq": -3.09602482994691,
+   "F_bilateral_clahe": -2.8002551098748856,
+   "G_bilateral_window_blackhat": -2.96048328395374
+  }
+ },
+ "qwen": {
+  "auroc": {
+   "A_prepared": 0.6461397058823529,
+   "B_bilateral": 0.6599264705882353,
+   "C_window": 0.5707720588235294,
+   "D_bilateral_window": 0.5376838235294118,
+   "E_hist_eq": 0.5919117647058824,
+   "F_bilateral_clahe": 0.6222426470588235,
+   "G_bilateral_window_blackhat": 0.6479779411764706
+  },
+  "pick": "B_bilateral",
+  "cutoff": {
+   "A_prepared": -0.5185230233887117,
+   "B_bilateral": -0.6153424107498388,
+   "C_window": -0.46201031216932686,
+   "D_bilateral_window": -0.5868762147603739,
+   "E_hist_eq": -0.4110871775648543,
+   "F_bilateral_clahe": -0.502249351192991,
+   "G_bilateral_window_blackhat": -0.6466409755076337
+  }
+ },
+ "biomedclip": {
+  "auroc": {
+   "A_prepared": 0.6222426470588235,
+   "B_bilateral": 0.6397058823529411,
+   "C_window": 0.6534926470588235,
+   "D_bilateral_window": 0.6783088235294118,
+   "E_hist_eq": 0.6378676470588235,
+   "F_bilateral_clahe": 0.6525735294117647,
+   "G_bilateral_window_blackhat": 0.6819852941176471
+  },
+  "pick": "G_bilateral_window_blackhat",
+  "cutoff": {
+   "A_prepared": -0.007975424712925566,
+   "B_bilateral": -0.009472210718063163,
+   "C_window": -0.008568774671385102,
+   "D_bilateral_window": -0.010495064314454794,
+   "E_hist_eq": -0.005025311911880386,
+   "F_bilateral_clahe": -0.007804487055788437,
+   "G_bilateral_window_blackhat": -0.007380911048647819
+  }
+ },
+ "openclip": {
+  "auroc": {
+   "A_prepared": 0.5027573529411765,
+   "B_bilateral": 0.5174632352941176,
+   "C_window": 0.4742647058823529,
+   "D_bilateral_window": 0.4797794117647059,
+   "E_hist_eq": 0.4568014705882353,
+   "F_bilateral_clahe": 0.46599264705882354,
+   "G_bilateral_window_blackhat": 0.4375
+  },
+  "pick": "B_bilateral",
+  "cutoff": {
+   "A_prepared": 0.00010961167258667012,
+   "B_bilateral": 0.00037864401169559537,
+   "C_window": 0.0003338331703607942,
+   "D_bilateral_window": 0.0007419493779832241,
+   "E_hist_eq": -8.681436598885292e-05,
+   "F_bilateral_clahe": 0.0005842106891613381,
+   "G_bilateral_window_blackhat": 0.0005975748941886658
+  }
+ }
+}

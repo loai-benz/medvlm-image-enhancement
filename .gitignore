@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.gradio/
+.env
+.DS_Store
+*.code-workspace
+.superpowers/
+
+# datasets, model answers and every per-person file stay on the local machine
+data/
+cache/
+
+# folders of earlier experiments: local copies can hold per-person OASIS files, never commit them
+results/dementia_*/
+notebooks/
+/20*.txt
