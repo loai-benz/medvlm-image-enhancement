@@ -81,7 +81,7 @@ You need [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com). One 
 git clone https://github.com/loai-benz/medvlm-image-enhancement.git && cd medvlm-image-enhancement
 uv sync                       # Python 3.11 and all packages
 ollama pull medgemma1.5:4b    # MedGemma 1.5, about 3.3 GB (Ollama must be running)
-uv run python app.py          # demo at http://127.0.0.1:7860: upload an X-ray, see the answer for every technique
+uv run python app.py          # demo at http://127.0.0.1:7860: press Submit for the sample X-ray, or upload your own
 ```
 
 Repeat the main X-ray experiment:
@@ -114,7 +114,7 @@ scripts/     one script per experiment, plus the downloads and the figures
 results/     every number shown here, as tables
 docs/        guides for both parts, literature comparison
 tests/       our operations are checked against SciPy and scikit-image, which are used only here
-app.py       the demo
+app.py       the demo (sample_tb.png is its sample X-ray)
 ```
 
 **Add your own technique:** write a function in [tb/conditions.py](tb/conditions.py) that takes a case and returns an image, and add it

@@ -208,6 +208,17 @@ CONDITIONS |= {
     "clahe_soft_lungs": _inside_lungs(clahe_soft),
 }
 
+BEST = "smooth_clahe_mild_lungs"  # confirmed with MedGemma on Shenzhen
+NAMES = {  # for the figures and the demo
+    "original": "Original",
+    "smooth_clahe_mild_lungs": "Smoothing + mild lung CLAHE", "dim_outside": "Dim outside lungs", "lung_window": "Lung windowing",
+    "smooth": "Gaussian smoothing", "clahe_lungs_blend": "CLAHE in lungs, 35% blend", "clahe_mild_lungs": "Mild CLAHE in lungs",
+    "crop_clahe_mild": "Crop + mild CLAHE", "crop_lungs": "Crop to lungs", "crop_smooth": "Crop + smoothing", "bilateral": "Bilateral filter",
+    "clahe_lungs": "CLAHE in lungs", "stretch": "Contrast stretch", "gamma_0.7": "Gamma 0.7 (brighter)", "gamma_1.5": "Gamma 1.5 (darker)",
+    "median3": "Median filter", "unsharp": "Unsharp masking", "unsharp_lungs": "Unsharp in lungs", "hist_eq_lungs": "Histogram eq. in lungs",
+    "hist_eq": "Histogram equalization", "crop_lung_window": "Crop + lung windowing", "clahe_soft_lungs": "Softer CLAHE in lungs",
+    "clahe": "CLAHE", "lungs_only": "Lungs only, rest black"}
+
 # techniques are compared on dev, and the best of each family goes to the test split
 FAMILIES = {
     "point": ["stretch", "hist_eq", "gamma_0.7", "gamma_1.5", "clahe", "lung_window"],

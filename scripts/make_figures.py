@@ -17,20 +17,13 @@ from core.enhance import clahe
 from core.preprocess import gaussian_blur, to_gray
 from medvlm.metrics import binary_metrics
 from tb import lungs
+from tb.conditions import NAMES
 
 OUT = Path("docs/img")
 GREEN, GREY, RED, INK = "#129C59", "#A7B2BB", "#D9574C", "#25313B"
 plt.rcParams.update({"font.family": "sans-serif", "font.size": 10, "text.color": INK, "axes.labelcolor": INK,
                      "xtick.color": INK, "ytick.color": INK, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.spines.left": False, "axes.edgecolor": GREY})
-TB_NAMES = {
-    "smooth_clahe_mild_lungs": "Smoothing + mild lung CLAHE", "dim_outside": "Dim outside lungs", "lung_window": "Lung windowing",
-    "smooth": "Gaussian smoothing", "clahe_lungs_blend": "CLAHE in lungs, 35% blend", "clahe_mild_lungs": "Mild CLAHE in lungs",
-    "crop_clahe_mild": "Crop + mild CLAHE", "crop_lungs": "Crop to lungs", "crop_smooth": "Crop + smoothing", "bilateral": "Bilateral filter",
-    "clahe_lungs": "CLAHE in lungs", "stretch": "Contrast stretch", "gamma_0.7": "Gamma 0.7 (brighter)", "gamma_1.5": "Gamma 1.5 (darker)",
-    "median3": "Median filter", "unsharp": "Unsharp masking", "unsharp_lungs": "Unsharp in lungs", "hist_eq_lungs": "Histogram eq. in lungs",
-    "hist_eq": "Histogram equalization", "crop_lung_window": "Crop + lung windowing", "clahe_soft_lungs": "Softer CLAHE in lungs",
-    "clahe": "CLAHE", "lungs_only": "Lungs only, rest black"}
 
 
 def rows(path: str) -> list[dict]:
@@ -64,7 +57,7 @@ def tb_techniques() -> None:
     for r in rows("results/tb/dev/answers.csv"):
         by[r["condition"]].append((r["truth"] == "True", {"True": True, "False": False}.get(r["pred"])))
     ba = {c: binary_metrics(*zip(*v))["balanced_accuracy"] for c, v in by.items()}
-    change = sorted(((100 * (ba[c] - ba["original"]), TB_NAMES[c]) for c in ba if c != "original"), key=lambda t: t[0])
+    change = sorted(((100 * (ba[c] - ba["original"]), NAMES[c]) for c in ba if c != "original"), key=lambda t: t[0])
     v = np.array([c for c, _ in change])
     fig, ax = plt.subplots(figsize=(8, 6.6))
     ax.barh(range(len(v)), v, height=0.68, color=[GREEN if c > 0.05 else RED if c < -0.05 else GREY for c in v])
