@@ -47,6 +47,8 @@ more often repeats "TB or Normal", which counts as wrong. It finds 69 % of the T
 
 ### Brain MRI
 
+![The best technique, step by step](docs/img/mri.jpeg)
+
 In the first test MedGemma said "Non-demented" to almost everyone, with or without enhancement. We then cleaned the images (correct
 shape, upright, brain only) and used the model's score instead of its word. Several techniques looked better on the 66 people used to
 choose, but **not on the 100 test people**:
