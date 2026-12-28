@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "table",
+    "url": "https://sites.wustl.edu/oasisbrains/files/2024/03/oasis_longitudinal_demographics-8d83e569fa2e2d30.xlsx",
+    "sha256": "2298ed89718ffeb4131ee41ab22bada949542e028bda0c9356c6688c944f930e"
+  },
+  {
+    "kind": "scans",
+    "url": "https://download.nrg.wustl.edu/data/OAS2_RAW_PART1.tar.gz",
+    "sha256": "6df8fa570698c1f65769709275ca946f076838fb6b3c305c042ae6957897ac64"
+  },
+  {
+    "kind": "scans",
+    "url": "https://download.nrg.wustl.edu/data/OAS2_RAW_PART2.tar.gz",
+    "sha256": "50bc39b6d911d7fca665bae496c54f92a18e9c96c548df3e5e35a9f763f0fd5f"
+  },
+  {
+    "kind": "scans",
+    "url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc10.tar.gz",
+    "sha256": "24bece6af5b7076c3da8a4dceff18ab3cafaa13d07fc5ce6ae419b42bf25edc6"
+  },
+  {
+    "kind": "scans",
+    "url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc11.tar.gz",
+    "sha256": "3e3023b7a229fcc04b830acb7ffd0a2625c15ed3183b2623f429c0e95122b12e"
+  },
+  {
+    "kind": "scans",
+    "url": "https://download.nrg.wustl.edu/data/oasis_cross-sectional_disc12.tar.gz",
+    "sha256": "b0189de4bd922148a7a7956d8d3056278f0420f523a264d7a5cf799640cacacd"
+  }
+]

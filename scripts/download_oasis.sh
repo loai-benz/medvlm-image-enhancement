@@ -4,17 +4,20 @@
 # Rerunning safely resumes partial downloads and skips files that are already extracted.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+umask 077
 mkdir -p data/oasis
 
 CLINICAL_URL="https://sites.wustl.edu/oasisbrains/files/2024/04/oasis_cross-sectional-5708aa0a98d82080.xlsx"
 KAGGLE_URL="https://www.kaggle.com/api/v1/datasets/download/ninadaithal/imagesoasis"
 
-if [ ! -s data/oasis/oasis_cross-sectional.xlsx ]; then
-  curl -fL --retry 5 --retry-delay 5 -o data/oasis/oasis_cross-sectional.xlsx "$CLINICAL_URL"
+if [ ! -s data/oasis/oasis_cross-sectional.csv ] && ! python3 -m zipfile -t data/oasis/oasis_cross-sectional.xlsx >/dev/null 2>&1; then
+  curl -fL --retry 5 --retry-delay 5 -o data/oasis/oasis_cross-sectional.xlsx.part "$CLINICAL_URL"
+  python3 -m zipfile -t data/oasis/oasis_cross-sectional.xlsx.part
+  mv data/oasis/oasis_cross-sectional.xlsx.part data/oasis/oasis_cross-sectional.xlsx
 fi
 
 if [ ! -s data/oasis/oasis_cross-sectional.csv ]; then
-  uv run python -c "
+  uv run --frozen python -c "
 import csv, zipfile, xml.etree.ElementTree as ET
 from pathlib import Path
 ns = {'m': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
@@ -35,20 +38,19 @@ with zipfile.ZipFile('data/oasis/oasis_cross-sectional.xlsx') as z:
         if vals:
             rows.append([vals.get(i, '') for i in range(max(vals) + 1)])
 width = len(rows[0])
-with open('data/oasis/oasis_cross-sectional.csv', 'w', newline='') as f:
+with open('data/oasis/oasis_cross-sectional.csv.part', 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow(rows[0])
     for row in rows[1:]:
         w.writerow(row + [''] * (width - len(row)))
 "
+  mv data/oasis/oasis_cross-sectional.csv.part data/oasis/oasis_cross-sectional.csv
 fi
 
-curl -fL -C - --retry 5 --retry-delay 5 -o data/oasis/imagesoasis.zip "$KAGGLE_URL"
-
-if [ ! -d data/oasis/images ] || [ -z "$(find data/oasis/images -name '*.jpg' -print -quit 2>/dev/null)" ]; then
-  mkdir -p data/oasis/images
-  unzip -q -o data/oasis/imagesoasis.zip -d data/oasis/images
+if ! python3 -m zipfile -l data/oasis/imagesoasis.zip >/dev/null 2>&1; then
+  curl -fL -C - --retry 5 --retry-delay 5 -o data/oasis/imagesoasis.zip "$KAGGLE_URL"
 fi
+uv run --frozen python -m scripts.mri_download
 
 echo "Clinical CSV rows: $(($(wc -l < data/oasis/oasis_cross-sectional.csv) - 1))  (expected 436)"
 echo "JPG slices found:  $(find data/oasis/images -name '*.jpg' | wc -l)"

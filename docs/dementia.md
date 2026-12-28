@@ -3,6 +3,9 @@
 **Question.** Does classical image enhancement help a frozen VLM recognise dementia on brain MRI?
 **Answer.** Not shown. What looked better on the 66 people used to choose gave no gain on 100 other people, in any of four models.
 
+The [later nine-slice comparisons](mri-screen.md) tested 26 techniques against the original MRI on small development subsets.
+The results below describe the earlier 66-person selection and 100-person internal check.
+
 ## Data
 
 [OASIS-1](https://doi.org/10.1162/jocn.2007.19.9.1498), people aged 60 or older with a dementia rating (CDR) and slices in the Kaggle release:
@@ -38,12 +41,12 @@ Tables: [66 people](../results/dementia/first_test/dev/summary.md), [100 people]
 Maybe the slices were the problem: they are stored lying on their side and squeezed. So we cleaned them ([dementia/prepare.py](../dementia/prepare.py)):
 
 1. **Correct:** stretch to the right shape (× 1.25) and turn upright.
-2. **Prepare:** choose the same three brain levels in everyone, keep only the brain, same brightness, same crop. This is "no enhancement".
+2. **Prepare:** choose the same three brain levels in everyone, keep only the brain, same brightness, same crop. This is the prepared baseline for the filter comparisons.
 3. **Enhance:** one of the versions below.
 
 | Version | Enhancement |
 |---|---|
-| A | none |
+| A | prepared baseline, no extra filter |
 | B | bilateral filter (σ = 1.5 pixels, 0.10 grey level) |
 | C | brightness window (2nd percentile → 0, 90th → 0.85) |
 | **D** | bilateral + window: **the main test, fixed beforehand** |
@@ -54,7 +57,7 @@ Maybe the slices were the problem: they are stored lying on their side and squee
 Because the word is almost always "Non-demented", we read the model's **score**: how likely "Demented" is compared with "Non-demented", averaged
 over both orders of the two labels and over the three slices. AUROC asks: do people with dementia get higher scores?
 
-**On the 66 people** (no enhancement: 0.551):
+**On the 66 people**, the prepared baseline scored 0.551.
 
 | Version | Change in AUROC [95 %] | Corrected p |
 |---|---|---|
@@ -69,7 +72,7 @@ over both orders of the two labels and over the three slices. AUROC asks: do peo
 
 ![AUROC on the 66 people and on the 100 test people](img/dementia_choose_test.png)
 
-In every group the enhanced versions scored below "no enhancement", but all 95 % ranges of the change include zero, so this can be chance. The "MRI prompt"
+In every group the enhanced versions scored below the prepared baseline, but all 95 % ranges of the change include zero, so this can be chance. The "MRI prompt"
 gives MedGemma the role of a specialist and names the enhancement. We had tried 27 setups on the same 66 people; the best of many always looks
 better than it is.
 

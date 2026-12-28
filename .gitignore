@@ -11,6 +11,14 @@ __pycache__/
 # datasets, model answers and every per-person file stay on the local machine
 data/
 cache/
+mri_examples/
+.mri-build-*/
+mri_examples.zip
+medvlm-demo-bundle-private*.zip
+mri-work/
+mri-transfer/
+private_inputs.npz
+private_manifest.json
 
 # folders of earlier experiments: local copies can hold per-person OASIS files, never commit them
 results/dementia_*/

@@ -50,21 +50,47 @@ def qwen():
     return score
 
 
-def clip(name: str):
+def _load_clip(name, device):
     import open_clip
     import torch
     from huggingface_hub import snapshot_download
-    from PIL import Image
     repo, rev = CLIP[name]
     files = snapshot_download(repo, revision=rev, allow_patterns=["open_clip_config.json", "open_clip_model.safetensors", "open_clip_pytorch_model.bin", "*.txt", "*.json"],
                               ignore_patterns=["example_data/*"] + (["*.bin"] if name == "openclip" else []))
     model, prep = open_clip.create_model_from_pretrained(f"local-dir:{files}")
     tok = open_clip.get_tokenizer(f"local-dir:{files}")
-    device = "cuda" if torch.cuda.is_available() else "cpu"
     model.eval().to(device)
     unit = lambda v: v / v.norm(dim=-1, keepdim=True)
     with torch.inference_mode():
         t = {k: unit(model.encode_text(tok(v).to(device))) for k, v in TEXTS.items()}
+
+    return model, prep, t, unit
+
+
+def clip_batch(name):
+    """CPU path used for the small nine-slice screen. Keep slice and person order."""
+    import torch
+    from PIL import Image
+    model, prep, text, unit = _load_clip(name, "cpu")
+
+    @torch.inference_mode()
+    def score(stacks):
+        flat = stacks.reshape(-1, *stacks.shape[-2:])
+        scores = []
+        for i in range(0, len(flat), 16):
+            batch = torch.stack([prep(Image.fromarray(x).convert("RGB")) for x in flat[i:i + 16]])
+            v = unit(model.encode_image(batch))
+            scores.append((v @ text[True].T).mean(1) - (v @ text[False].T).mean(1))
+        return torch.cat(scores).numpy().reshape(stacks.shape[:2])
+
+    return score
+
+
+def clip(name: str):
+    import torch
+    from PIL import Image
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    model, prep, t, unit = _load_clip(name, device)
 
     def score(img: np.ndarray) -> float:
         with torch.inference_mode():

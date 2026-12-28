@@ -18,7 +18,7 @@ image ──> one enhancement from the course (or none) ──> MedGemma 1.5, fr
 |---|---|---|
 | Choose the technique on | Montgomery, 138 X-rays | OASIS-1, 66 people |
 | Test it on | Shenzhen, 662 new X-rays | OASIS-1, 100 other people |
-| MedGemma, original image | 75.2 % balanced accuracy | 0.564 AUROC |
+| MedGemma, baseline | 75.2 % balanced accuracy | 0.564 AUROC on prepared images |
 | MedGemma, best enhancement | **79.3 %**, p = 0.002: confirmed gain | 0.539: no gain shown |
 
 Balanced accuracy is the average of "sick people found" and "healthy people recognised" (50 % = guessing). AUROC asks how often a
@@ -59,6 +59,27 @@ Three more models (Qwen2.5-VL 3B, OpenCLIP, BiomedCLIP) showed no gain either. T
 brain, without any AI, reaches 0.665 on the same 100 people. These people were also in our first test, so this is an internal check.
 Details: [docs/dementia.md](docs/dementia.md).
 
+#### Nine slices and the original MRI as the baseline
+
+We also tested **26 techniques**, counting preparation itself as an enhancement. These small comparisons reuse
+people from the development group. The earlier 100-person test did not evaluate these 26 techniques.
+
+| Frozen model | People | Original → full preparation, AUROC | Balanced accuracy |
+|---|---:|---:|---:|
+| OpenCLIP | 10 | 0.60 → 0.16 | 60% → 20% |
+| BiomedCLIP | 10 | 0.44 → 0.92 | 40% → 60% |
+
+Full preparation corrected geometry, normalized brightness, masked the brain and cropped the image.
+**Neither model showed a statistically reliable AUROC gain** after correction for 26 comparisons per model.
+In a separate local run, MedGemma answered “Non-demented” on all 81 requests across three of those people.
+The formal Ollama study stopped at a technical control.
+
+[Methods and limits](docs/mri-screen.md) · [All CLIP comparisons](results/dementia/nine/clip_10.csv) ·
+[MedGemma demonstration](results/dementia/nine/medgemma_3.csv)
+
+The [two-tab desktop demo](DEMO_SETUP.md) shows the original and enhanced MRI slices side by side.
+The MRI tab needs a separate private example pack. The example pack is not distributed with the code.
+
 ### Compared with the literature
 
 | TB, accuracy on Shenzhen | | Dementia, AUROC | |
@@ -66,7 +87,7 @@ Details: [docs/dementia.md](docs/dementia.md).
 | Specialist trained on Shenzhen (Taşçı 2021) | 97.7 % | GPT-6.3 Astra, frozen, 3D scan (Xu 2026) | 0.884 |
 | Specialist trained elsewhere (Hwang 2019) | 92.9 % | BiomedCLIP + classifier (Diana-Albelda 2026) | 0.858 |
 | CheXficient, medical VLM (Akhtar 2026) | 84.9 % | MedGemma 1.5, "atrophy?" (Yun 2026) | 0.626 |
-| **MedGemma, enhanced (ours)** | **79.2 %** | **MedGemma, no enhancement (ours)** | **0.564** |
+| **MedGemma, enhanced (ours)** | **79.2 %** | **MedGemma, prepared baseline (ours)** | **0.564** |
 | **MedGemma, original (ours)** | **74.9 %** | **MedGemma, enhanced (ours)** | **0.539** |
 | OpenCLIP, general VLM (Akhtar 2026) | 51.7 % | MedGemma 1.5, "Alzheimer's?" (Yun 2026) | 0.522 |
 
@@ -123,7 +144,7 @@ to `CONDITIONS` and `FAMILIES`. The experiment and the demo pick it up.
 ## Rules we followed
 
 - No training. The settings of every technique were fixed before the test.
-- Techniques are chosen on one group and tested on another. For the main tests the rules were written down first.
+- For the main comparisons we chose techniques on one group and tested them on another. The small nine-slice screens are exploratory.
 - An answer that is not clearly one of the two labels counts as wrong.
 - No participant pictures, IDs or per-person results of OASIS are in this repository.
 
